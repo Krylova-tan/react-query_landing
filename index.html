@@ -1,0 +1,193 @@
+<?php
+// Обработка формы если отправлена на этот же файл (опционально, если нужен fallback)
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $name = $_POST['name'] ?? '';
+    $phone = $_POST['phone'] ?? '';
+    $subid = $_POST['subid'] ?? '';
+    $offerId = $_POST['offerId'] ?? '';
+
+    error_log("Form submitted to index: Name=$name, Phone=$phone, SubID=$subid, OfferID=$offerId");
+
+    header('Location: thankyou.php');
+    exit;
+}
+?>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comprar Flexacil Ultra barato. Precios, opiniones. ¡Pedir Flexacil Ultra Ahora!</title>
+  <link type="text/css" href="./css/style.css" rel="stylesheet">
+  <link rel="icon" href="./img/favicon.ico">
+  <meta name="referrer" content="no-referrer" />
+</head>
+
+<body data-invalid-name-text="¡Introduzca su nombre correctamente!" class="ev-date"
+  data-invalid-phone-text="¡Por favor, introduzca un número de teléfono válido, de lo contrario no podremos contactar con usted!">
+  <div class="wrapper">
+    <header>
+      <div class="page-wrapper__inner transitionall hiddenoverflowsmall f-padding">
+        <div class="clearfix top-block">
+          <div class="pull-right">
+            <ul class="top-menu">
+              <li>
+                <button class="for-event lt0 ever-popup-btn">Cómo ordenar</button>
+              </li>
+              <li>
+                <a class="for-event lt1" data-href=".slide6" href="#use">Cómo aplicar</a>
+              </li>
+              <li>
+                <a class="for-event lt3" data-href=".slide7" href="#otzivi"> Comentarios </a>
+              </li>
+            </ul>
+            <a href="#order">
+              <div class="burger">
+                <div class="burger-item"></div>
+              </div>
+            </a>
+          </div>
+          <div class="top_logo">
+            <span class="logo-text">Flexacil Ultra</span>
+          </div>
+        </div>
+        <h1 class="lt4">¿Le duelen las articulaciones?</h1>
+        <ul class="listslide1">
+          <li>
+            <p><span class="lt5">Ayuda a aliviar el dolor de las contusiones, el reumatismo y la osteocondrosis</span></p>
+          </li>
+          <li>
+            <p><span class="lt6">Promueve la eliminación de depósitos de sal<br></span></p>
+          </li>
+          <li>
+            <p><span class="lt7">Tiene la propiedad de reparar cartílagos y articulaciones<br></span></p>
+          </li>
+        </ul>
+        <div class="realworks-block dib pts lt9">¡Esto puede funcionar!</div>
+        <div class="good-header"></div>
+        <div class="formbg" id="order">
+          <div class="form-top lt10">Último descuento</div>
+          <div class="formskid"></div>
+          <div class="price-wrap">
+            <div class="wrap-block">
+              <div class="p__title">Precio antiguo</div>
+              <div class="js_old_price_curs price_old lt14" style="text-decoration: line-through;">
+                <span class="x_price_previous" style="text-decoration: line-through;">298</span>
+                <span class="x_currency" style="text-decoration: line-through;">pen</span>
+              </div>
+            </div>
+            <div class="wrap-block">
+              <div class="p__title">Precio nuevo</div>
+              <div class="js_new_price_curs price_main lt13">
+                <span class="x_price_current">149</span> <span class="x_currency">pen</span>
+              </div>
+            </div>
+          </div>
+          <form method="POST" class="x_order_form orderformcdn order_form f-form">
+            <input class="inp" name="name" placeholder="Su nombre" required>
+            <input class="inp only_number phone" name="phone" placeholder="Número de teléfono" required>
+            <input type="hidden" name="subid" value="{subid}">
+            <input type="hidden" name="offerId" value="{offer_id}">
+            <button class="js-submit pts js_submit lt15" type="submit">Ordenar</button>
+          </form>
+        </div>
+      </div>
+    </header>
+
+    <div class="slide2">
+      <div class="page-wrapper__inner">
+        <h2 class="lt16">1 curso de "Flexacil Ultra" puede contribuir a:</h2>
+        <div class="fs0">
+          <div class="dib text-center s2dib pts slide2-img">
+            <div class="s2-img-wrap">
+              <img alt="s21" src="./img/s21.png">
+            </div>
+            <div class="s2text lt17">Aliviar el dolor<br></div>
+          </div>
+          <div class="dib text-center s2dib pts slide2-img">
+            <div class="s2-img-wrap">
+              <img alt="s21" src="./img/s22.png">
+            </div>
+            <div class="s2text lt18">Reducir la rigidez y las tensiones</div>
+          </div>
+          <div class="dib text-center s2dib pts">
+            <div class="s2-img-wrap">
+              <img alt="s21" src="./img/s23.png">
+            </div>
+            <div class="s2text lt19">Aliviar la hinchazón y el enrojecimiento de la piel</div>
+          </div>
+          <div class="dib text-center s2dib pts">
+            <div class="s2-img-wrap">
+              <img alt="s21" src="./img/s24.png">
+            </div>
+            <div class="s2text lt20">Eliminar el crujido en las articulaciones</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="page-wrapper__inner">
+        <h2 class="lt63">¡Olvídese de la incomodidad al moverse!<br>¡Vuelva a una vida activa!</h2>
+        <div class="ftext lt64"><b>¡Flexacil Ultra</b><br>ayuda con la osteocondrosis, la artritis y las lesiones!</div>
+        <div class="fmuzi"></div>
+        <div class="sustabot"></div>
+        <div class="formbg transitionall">
+          <div class="formbg-header lt67">¡Ordene ahora!</div>
+          <div class="price-wrap second">
+            <div class="wrap-block">
+              <div class="p__title">Precio antiguo</div>
+              <div class="js_old_price_curs price_old lt14" style="text-decoration: line-through;">
+                <span class="x_price_previous" style="text-decoration: line-through;">298 </span>
+                <span class="x_currency" style="text-decoration: line-through;">pen</span>
+              </div>
+            </div>
+            <div class="wrap-block">
+              <div class="p__title">Precio nuevo</div>
+              <div class="js_new_price_curs price_main lt13">
+                <span class="x_price_current">149</span> <span class="x_currency">pen</span>
+              </div>
+            </div>
+          </div>
+          <form method="POST" class="x_order_form orderformcdn order_form" id="order_form0">
+            <input class="inp" name="name" placeholder="Su nombre" required>
+            <input class="inp only_number phone" name="phone" placeholder="Número de teléfono" required>
+            <input type="hidden" name="subid" value="{subid}">
+            <input type="hidden" name="offerId" value="{offer_id}">
+            <button class="js-submit pts js_submit lt71" type="submit">Ordenar</button>
+          </form>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./js/jquery.min.js"></script>
+  <script>
+    $(document).ready(function() {
+      $('.order_form').on('submit', function(e) {
+        e.preventDefault();
+
+        const $form = $(this);
+        const data = $form.serialize();
+
+        $.ajax({
+          url: './api.php',
+          type: 'POST',
+          data: data,
+          success: function(response) {
+            if (response.success) {
+              window.location.href = 'thankyou.php';
+            } else {
+              alert('Error: ' + response.message);
+            }
+          },
+          error: function() {
+            alert('Произошла ошибка при отправке формы.');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
